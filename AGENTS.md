@@ -1,10 +1,7 @@
-# Where You Want to Live 协作说明
+# Where You Want to Live
 
-先读 [项目首页](README.md) 与 [决策记录](Docs/Decisions.md)，再按任务阅读对应专题。
-
-- 本轮交付限定为 Markdown。未经新的开发指令，不生成 Unity 工程、代码、素材、安装包或依赖配置。
-- 使用中文维护设计，保留必要的英文专名。明确区分制作人已确认的选择、建议、示例和待验结果。
-- 新决定若影响人物、地图或验收，同步更新关联文档。提交前检查相对链接、文件清单与版本差异。
-- 开始首批实现前给出工作范围和 Token 预估。后续如引入已有工程，先比较两边历史，保留原工程和场景资源标识。
-- 真实城市数据和手工测试区分开管理。外部资产进入发行内容前记录来源、许可与署名要求。
-- 区分独立规则测试、Unity 编辑器检查和 Windows 实机结果。概念视频与设计文档不能证明功能已运行。
+Use Unity 6 and C#. Keep Core independent of Unity. Preserve scene and script GUIDs.
+Run the rules checks in Docs/QA.md after changes to gameplay logic.
+Distinguish editor checks from standalone C# tests in reports.
+Keep real city data separate from the synthetic fixture. Record provenance before bundling external assets.
+Use Unity 6000.7.0f1. Keep changes in the workspace unless the user explicitly requests a GitHub push.

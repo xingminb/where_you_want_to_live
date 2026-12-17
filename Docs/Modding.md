@@ -1,6 +1,6 @@
 # 玩家 Mod 地图
 
-[项目首页](../README.md) · [大世界与城市地图](OpenWorld.md) · [多人联机](Multiplayer.md)
+[项目首页](../Design.md) · [大世界与城市地图](OpenWorld.md) · [多人联机](Multiplayer.md)
 
 ## 已确认的方向
 

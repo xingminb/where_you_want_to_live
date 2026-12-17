@@ -1,6 +1,6 @@
 # 多人联机｜和朋友住在同一座福冈
 
-[项目首页](../README.md) · [人物流程](CharacterFlow.md) · [验收计划](Production.md) · [大世界与城市地图](OpenWorld.md) · [玩家 Mod 地图](Modding.md)
+[项目首页](../Design.md) · [人物流程](CharacterFlow.md) · [验收计划](Production.md) · [大世界与城市地图](OpenWorld.md) · [玩家 Mod 地图](Modding.md)
 
 ## 已确认的房间规则
 
@@ -48,7 +48,7 @@
 
 | 项目 | 建议 | 原因 |
 | --- | --- | --- |
-| 网络框架 | Netcode for GameObjects、FishNet 或 Mirror，开发前再比较 | 都支持 Unity 6 和 10 人规模，需实测与 Steam 传输层的配合 |
+| 网络传输 | 0.1.0 原型用自写的局域网 TCP（`Assets/Harbor/Core/Lan.cs`）。上 Steam 前比较保留自写传输，或改用 Netcode for GameObjects、FishNet、Mirror | 都能承载 10 人，需实测与 Steam 传输层的配合 |
 | 连接 | Steam Lobby 邀请好友，经 Steam Networking Sockets 中继 | 不用开端口，不暴露玩家 IP |
 | 权威 | 由房主判定一切结果 | 防止数据不一致和简单作弊 |
 
@@ -56,7 +56,7 @@
 
 ## 开发时就要遵守的写法
 
-即使先做单人版本，以下三条也从首批实现开始遵守，以后接入联机只需“接线”，不必重写。
+以下三条让单人和联机共用同一套规则，以后更换传输方式或接入 Steam 只需“接线”，不必重写。
 
 1. **规则与表现分开**。钱、时间、租约、产权、关系集中由规则系统管理，场景脚本只负责显示与输入，不直接改数值。
 2. **所有操作走“请求→规则执行”**。例如买房先生成购买请求，由规则系统检查后执行。单人时请求直接交给本地规则系统，联机时改为发给房主。
