@@ -1,6 +1,6 @@
 # 多人联机｜和朋友住在同一座福冈
 
-[项目首页](../README.md) · [人物流程](CharacterFlow.md) · [验收计划](Production.md)
+[项目首页](../Design.md) · [人物流程](CharacterFlow.md) · [验收计划](Production.md)
 
 ## 已确认的房间规则
 

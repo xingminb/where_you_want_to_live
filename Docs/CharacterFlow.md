@@ -1,6 +1,6 @@
 # 人物与生活流程
 
-[项目首页](../README.md) · [游戏设计](GameDesign.md)
+[项目首页](../Design.md) · [游戏设计](GameDesign.md)
 
 ## 选择世界
 

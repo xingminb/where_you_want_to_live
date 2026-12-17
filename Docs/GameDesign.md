@@ -1,6 +1,6 @@
 # 游戏设计｜住进一座城市
 
-[项目首页](../README.md) · [决策记录](Decisions.md)
+[项目首页](../Design.md) · [决策记录](Decisions.md)
 
 ## 核心体验
 
