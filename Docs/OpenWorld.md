@@ -1,6 +1,6 @@
 # 大世界与城市地图
 
-[项目首页](../README.md) · [福冈地图与美术](WorldAndArt.md) · [玩家 Mod 地图](Modding.md) · [好友联机](Multiplayer.md)
+[项目首页](../README.md) · [福冈地图与美术](WorldAndArt.md) · [玩家 Mod 地图](Modding.md) · [多人联机](Multiplayer.md)
 
 ## 已确认的方向
 
